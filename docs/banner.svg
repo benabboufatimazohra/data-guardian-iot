@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" role="img" aria-label="DataGuardian IoT: cloud-free monitoring for server rooms">
+  <rect width="1200" height="320" rx="20" fill="#101722"/>
+  <g fill="none" stroke="#2A3547" stroke-width="2">
+    <path d="M760 0v50l40 40h120l30 30h250M960 320v-50l40-40h200M1060 0v40l30 30h110"/>
+  </g>
+  <g fill="#3C83F6"><circle cx="800" cy="90" r="5"/><circle cx="1090" cy="70" r="5"/><circle cx="1000" cy="230" r="5"/></g>
+  <path d="M170 50c32 22 62 32 95 34v78c0 58-40 92-95 114-55-22-95-56-95-114V84c33-2 63-12 95-34z" fill="#1A2332" stroke="#3C83F6" stroke-width="9" stroke-linejoin="round"/>
+  <g fill="none" stroke="#F1F5F9" stroke-width="8" stroke-linecap="round">
+    <path d="M113 142a78 78 0 0 1 32-24M227 142a78 78 0 0 0-32-24M129 164a52 52 0 0 1 16-14M211 164a52 52 0 0 0-16-14"/>
+    <path d="M157 190v-70a13 13 0 0 1 26 0v70a24 24 0 1 1-26 0z"/>
+  </g>
+  <circle cx="170" cy="210" r="12" fill="#3C83F6"/><path d="M170 210v-64" stroke="#3C83F6" stroke-width="8" stroke-linecap="round"/>
+  <g font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif">
+    <text x="320" y="138" font-size="66" font-weight="700" fill="#F1F5F9">Data<tspan fill="#3C83F6">Guardian</tspan></text>
+    <text x="323" y="186" font-size="27" fill="#94A3B8">Cloud-free monitoring for server rooms</text>
+    <g font-size="19" font-weight="600">
+      <circle cx="331" cy="238" r="7" fill="#F97316"/><text x="347" y="245" fill="#F1F5F9">Temperature</text>
+      <circle cx="495" cy="238" r="7" fill="#38BDF8"/><text x="511" y="245" fill="#F1F5F9">Humidity</text>
+      <circle cx="627" cy="238" r="7" fill="#EF4444"/><text x="643" y="245" fill="#F1F5F9">Water leaks</text>
+      <circle cx="783" cy="238" r="7" fill="#10B981"/><text x="799" y="245" fill="#F1F5F9">Risk score</text>
+    </g>
+  </g>
+</svg>
