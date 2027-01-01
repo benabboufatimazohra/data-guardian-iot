@@ -98,7 +98,7 @@ float normVal(float val, float lo, float hi) {
 // Poids : température 40%, humidité 20%, eau 20%, tendance 20%
 float riskScore(float t, float h, int w, float trendT, float trendH) {
   float sT  = normVal(t, TEMP_WARNING, TEMP_CRITICAL + 4);      // temp
-  float sH1 = normVal(HUM_LOW + 5, h, HUM_LOW);                 // hum basse
+  float sH1 = normVal(HUM_LOW + 5 - h, 0, 5);               // hum basse
   float sH2 = normVal(h, HUM_HIGH - 5, HUM_HIGH + 10);          // hum haute
   float sH  = max(sH1, sH2);
   float sW  = w ? 1.0 : 0.0;                                     // eau
