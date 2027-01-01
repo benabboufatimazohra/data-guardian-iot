@@ -17,12 +17,9 @@ The board also calculates a **risk score** and says in words what caused it. Eve
 
 ## 📸 Screenshots
 
-<!-- Put the images in docs/screenshots/, then replace each "Coming soon" with:
-     <img src="docs/screenshots/dashboard.png" width="220" alt="Dashboard"> -->
-
-| Dashboard | Alerts | Alert analysis | Export |
+| Dashboard | Alerts | Alert history | Export |
 |:---:|:---:|:---:|:---:|
-| _Coming soon_ | _Coming soon_ | _Coming soon_ | _Coming soon_ |
+| <img src="docs/screenshots/dashboard.png" width="200" alt="Dashboard screen"> | <img src="docs/screenshots/alerts.jpg" width="200" alt="Alerts screen"> | <img src="docs/screenshots/history.jpg" width="200" alt="Alert history screen"> | <img src="docs/screenshots/export.png" width="200" alt="Export screen"> |
 
 ## ✨ Features
 
@@ -147,6 +144,10 @@ The board and the app each check the readings against their own limits. The app'
 | ESP8266 (NodeMCU) | – | Reads the sensors and serves the data |
 | DHT11 | **D4** (GPIO2) | Temperature and humidity |
 | Water sensor | **D5** (GPIO14) | Leak detection, digital output |
+
+<p align="center">
+  <img src="docs/hardware.jpg" width="260" alt="The real circuit: ESP8266, DHT11 and water sensor on a breadboard">
+</p>
 
 ### Board addresses
 
