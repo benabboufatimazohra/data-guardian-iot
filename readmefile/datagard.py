@@ -61,7 +61,7 @@ def _norm(val, lo, hi):
 # Poids: température 50%, humidité 30%, eau 20%
 def risk_score(t, h, w, trend_t, trend_h):
     s_t = _norm(t, TEMP_WARNING, TEMP_CRITICAL + 4)   # temp
-    s_h = max(_norm(HUM_LOW + 5, h, HUM_LOW),         # hum basse
+    s_h = max(_norm(HUM_LOW + 5 - h, 0, 5),          # hum basse
                _norm(h, HUM_HIGH - 5, HUM_HIGH + 10)) # hum haute
     s_w = 1.0 if w else 0.0                            # eau
     s_tt = _norm(trend_t, 0, 2.0)                      # tendance montante temp
